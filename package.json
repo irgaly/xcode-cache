@@ -17,7 +17,7 @@
     "@actions/github": "9.1.1"
   },
   "devDependencies": {
-    "@types/node": "24.19.2",
+    "@types/node": "26.6.12",
     "@vercel/ncc": "0.45.0",
     "ts-node": "10.9.1",
     "typescript": "6.0.2"
